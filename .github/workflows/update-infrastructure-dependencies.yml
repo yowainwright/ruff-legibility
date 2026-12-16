@@ -18,7 +18,7 @@ jobs:
           persist-credentials: false
           ref: main
       - name: Update dependencies
-        uses: yowainwright/codependence@34954621fbeda199ca442cd291daea488b441f03 # v1.1.2
+        uses: yowainwright/codependence@ac850703a12251878e93ef4d78d256bca95dbe8e # v1.2.0
         with:
           targets: docker github-actions
           pull-request: true
